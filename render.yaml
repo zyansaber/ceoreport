@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: dealership-report-hub
+    env: static
+    staticPublishPath: .

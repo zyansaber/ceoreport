@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dealership Team Manager Report Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">DT</div>
+          <div>
+            <p class="brand-title">Dealership Intelligence</p>
+            <p class="brand-subtitle">Team Manager Portal</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <button class="nav-item active">
+            <span class="nav-icon">🚚</span>
+            Factory yard sales
+          </button>
+          <button class="nav-item">
+            <span class="nav-icon">👤</span>
+            Sales person
+          </button>
+          <button class="nav-item">
+            <span class="nav-icon">🛠️</span>
+            Yard service
+          </button>
+        </nav>
+        <div class="sidebar-footer">
+          <p class="status-label">Live status</p>
+          <div class="status-card">
+            <div>
+              <p class="status-title">Operational sync</p>
+              <p class="status-meta">Updated 2 min ago</p>
+            </div>
+            <span class="status-pill">Stable</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">Dealership reporting / Q4 overview</p>
+            <h1>Interactive performance intelligence for the dealership team manager.</h1>
+            <p class="subhead">
+              Track factory yard activity, individual sales momentum, and yard service efficiency in
+              a unified, real-time command view.
+            </p>
+            <div class="hero-actions">
+              <button class="primary">Generate report</button>
+              <button class="ghost">Share snapshot</button>
+            </div>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <p class="metric-label">Factory yard sales</p>
+              <p class="metric-value">¥8.4M</p>
+              <p class="metric-change up">+14.2% vs last month</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-label">Sales person velocity</p>
+              <p class="metric-value">92%</p>
+              <p class="metric-change up">Top 5 reps exceeding goal</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-label">Yard service completion</p>
+              <p class="metric-value">3.8 hrs</p>
+              <p class="metric-change down">-18 min avg turnaround</p>
+            </div>
+          </div>
+        </header>
+
+        <section class="grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Factory yard sales pipeline</p>
+                <p class="card-subtitle">Forecasted conversions by inventory line.</p>
+              </div>
+              <span class="badge">Quarterly</span>
+            </div>
+            <div class="chart">
+              <div class="bar" style="--value: 86%">
+                <span>Commercial</span>
+                <strong>86%</strong>
+              </div>
+              <div class="bar" style="--value: 74%">
+                <span>Utility</span>
+                <strong>74%</strong>
+              </div>
+              <div class="bar" style="--value: 65%">
+                <span>Luxury</span>
+                <strong>65%</strong>
+              </div>
+              <div class="bar" style="--value: 92%">
+                <span>Fleet</span>
+                <strong>92%</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Sales person pulse</p>
+                <p class="card-subtitle">Top sellers and engagement score.</p>
+              </div>
+              <button class="link">View roster</button>
+            </div>
+            <ul class="list">
+              <li>
+                <div>
+                  <p class="list-title">Lin Wei</p>
+                  <p class="list-meta">38 deals • 97% close rate</p>
+                </div>
+                <span class="tag">Gold</span>
+              </li>
+              <li>
+                <div>
+                  <p class="list-title">Hiro Tan</p>
+                  <p class="list-meta">29 deals • 91% close rate</p>
+                </div>
+                <span class="tag">Silver</span>
+              </li>
+              <li>
+                <div>
+                  <p class="list-title">Maria Chen</p>
+                  <p class="list-meta">24 deals • 89% close rate</p>
+                </div>
+                <span class="tag">Bronze</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card wide">
+            <div class="card-header">
+              <div>
+                <p class="card-title">Yard service command board</p>
+                <p class="card-subtitle">Service throughput, allocation, and live issues.</p>
+              </div>
+              <span class="badge ghost">Live</span>
+            </div>
+            <div class="table">
+              <div class="table-row header">
+                <span>Service lane</span>
+                <span>Status</span>
+                <span>Technician</span>
+                <span>ETA</span>
+              </div>
+              <div class="table-row">
+                <span>Lane 01 • Inspection</span>
+                <span class="status-pill neutral">On track</span>
+                <span>H. Nakamura</span>
+                <span>42 min</span>
+              </div>
+              <div class="table-row">
+                <span>Lane 04 • Detailing</span>
+                <span class="status-pill warning">Priority</span>
+                <span>E. Griffin</span>
+                <span>18 min</span>
+              </div>
+              <div class="table-row">
+                <span>Lane 06 • Delivery prep</span>
+                <span class="status-pill stable">Clear</span>
+                <span>Z. Patel</span>
+                <span>55 min</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
